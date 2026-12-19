@@ -1,0 +1,6 @@
+{
+  "name": "makefun-boost-x-daily-20261218-2000",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node main.ts" }
+}
